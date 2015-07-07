@@ -1,4 +1,3 @@
-# Collection of MFEM screenshots
 
 This page collects screenshots from various simulations based on MFEM. Additional images can be found in the  [GLVis Gallery](https://code.google.com/p/glvis/wiki/Gallery).
 
