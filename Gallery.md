@@ -34,31 +34,31 @@ This page collects screenshots from various simulations based on MFEM. Additiona
 
 ----
 
-<img src="https://computation.llnl.gov/project/blast/images/TPblast_3dq2_t2_1024.png", width=600>
+<img src="http://mfem.github.io/images/TPblast_3dq2_t2_1024.png", width=600>
 
 *3D Arbitrary Lagrangian-Eulerian (ALE) simulation of a shock-triple point interaction with Q2-Q1 elements in the MFEM-based [BLAST](http://www.llnl.gov/casc/blast) shock hydrodynamics code. Volume visualization with [VisIt](http://visit.llnl.gov).*
 
 ----
 
-<img src="https://computation.llnl.gov/project/blast/images/cylimp_q4_uniform_t4.png", width=600>
+<img src="http://mfem.github.io/images/cylimp_q4_uniform_t4.png", width=600>
 
 *Planar inertial confinement fusion (ICF)-like implosion using mixed 4th finite elements in the MFEM-based [BLAST](http://www.llnl.gov/casc/blast) shock hydrodynamics code. Visualization with [VisIt](http://visit.llnl.gov).*
 
 ----
 
-<img src="http://images.mfem.googlecode.com/hg/rt-q8.png", width=400>
+<img src="http://mfem.github.io/images//rt-q8.png", width=400>
 
 *Purely Lagrangian Rayleigh-Taylor instability simulation using 8th order mixed elements in the MFEM-based [BLAST](http://www.llnl.gov/casc/blast) shock hydrodynamics code. Visualization with [GLVis](http://glvis.googlecode.com).*
 
 ----
 
-<img src="https://computation.llnl.gov/project/blast/ep-flow/taylor_impact_compare_3d.png", width=600>
+<img src="http://mfem.github.io/images/taylor_impact_compare_3d.png", width=600>
 
 *Modeling elastic-plastic flow in the 3D Taylor high-velocity impact problem using 4th order mixed elements in the MFEM-based [BLAST](http://www.llnl.gov/casc/blast) shock hydrodynamics code. Visualization with [VisIt](http://visit.llnl.gov).*
 
 ----
 
-<img src="https://computation.llnl.gov/project/blast/images/blast_rt_eulerian_q4_t3.png", width=400>
+<img src="http://mfem.github.io/images/blast_rt_eulerian_q4_t3.png", width=400>
 
 *Multi-mode Rayleigh-Taylor instability simulation using 4th order mixed elements in the MFEM-based [BLAST](http://www.llnl.gov/casc/blast) shock hydrodynamics code. Visualization with [VisIt](http://visit.llnl.gov).*
 
