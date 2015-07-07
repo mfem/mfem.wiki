@@ -7,7 +7,7 @@ This tutorial illustrates the building and sample use of the following MFEM seri
 
 An interactive documentation of all example codes is available [here](http://mfem.github.io/doxygen/examples/README_files/index.html).
 
-# Building
+## Building
 
 Follow the [serial instructions](https://github.com/mfem/mfem/wiki/Building#serial-version-of-mfem-and-glvis) to build the MFEM library and to start a GLVis server. The latter is the recommended visualization software for MFEM (though its use is optional).
 
@@ -26,7 +26,7 @@ g++ -O3 -I.. ex9.cpp -o ex9 -L.. -lmfem
 g++ -O3 -I.. ex10.cpp -o ex10 -L.. -lmfem
 ```
 
-# Example 1
+## Example 1
 
 This example code demonstrates the use of MFEM to define a simple
 linear finite element discretization of the Laplace problem
@@ -70,7 +70,7 @@ Average reduction factor = 0.610261
 
 The picture above shows the solution with level lines plotted in normal direction of a cutting plane, and was produced by typing "`AaafmIMMooo`" followed by cutting plane adjustments with "`z`", "`y`" and "`w`".
 
-# Example 2
+## Example 2
 
 This example code solves a simple linear elasticity problem describing a multi-material Cantilever beam. Note that the input mesh should have at least two materials and two boundary attributes as shown below:
 ```
@@ -124,7 +124,7 @@ One can visualize the vector field, e.g., by pressing "`dbAfmeoooovvaa`" followe
 
 ![](http://mfem.github.io/images/ex2-beam-tet.png)
 
-# Example 3
+## Example 3
 
 This example code solves a simple 3D electromagnetic diffusion problem corresponding to the second order definite Maxwell equation curl curl E + E = f discretized with the lowest order Nedelec finite elements. It computes the approximation error with a know exact solution, and requires a 3D input mesh:
 ```
