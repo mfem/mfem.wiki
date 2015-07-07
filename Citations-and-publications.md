@@ -1,9 +1,9 @@
-# Google Scholar citations
+## Google Scholar citations
 
  - [Recent](https://scholar.google.com/scholar?as_vis=1&q=%22mfem.googlecode.com%22+OR+%22code.google.com/p/mfem%22+OR+%22mfem+package%22+OR+%22AggieFEM%22++OR+%22unstructured+finite+element+package+aFEM%22+OR+%22scalable+finite+element+package+aFEM%22+OR+%22aFEM+finite+element+package%22+OR+%22glvis.googlecode%22+OR+%22code.google.com/p/glvis%22&hl=en&scisbd=2&as_sdt=1,5)
  - [All time](https://scholar.google.com/scholar?q=%22mfem.googlecode.com%22+OR+%22code.google.com/p/mfem%22+OR+%22mfem+package%22+OR+%22AggieFEM%22++OR+%22unstructured+finite+element+package+aFEM%22+OR+%22scalable+finite+element+package+aFEM%22+OR+%22aFEM+finite+element+package%22+OR+%22glvis.googlecode%22+OR+%22code.google.com/p/glvis%22&hl=en&as_sdt=1,5&as_vis=1)
 
-# Selected Publications
+## Selected Publications
 
   1. Tz. Kolev, J. Xu and Y. Zhu, [Multilevel Preconditioners for Reaction-Diffusion Problems with Discontinuous Coefficients](http://arxiv.org/abs/1411.7092), (submitted), **2015**.
   1. R. Anderson, V. Dobrev, Tz. Kolev and R. Rieben, [Monotonicity in High-Order Curvilinear Finite Element ALE Remap](http://www.llnl.gov/casc/blast/papers/ALE_IJNMF.pdf), *Int. J. Numer. Meth. Fluids*, 77(5), pp. 249–273, **2014**.
