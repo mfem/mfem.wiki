@@ -6,25 +6,25 @@ This page collects screenshots from various simulations based on MFEM. Additiona
 
 ![http://mfem.github.io/images/logo2-full.png](http://mfem.github.io/images/logo2-small.png)
 
-*A version of the MFEM logo demonstrating curvilinear elements, [adaptive mesh refinement](http://doxygen.mfem.googlecode.com/hg/examples/README_files/index.html?amr) and (idealized) parallel partitioning. Visualization with [GLVis](http://glvis.googlecode.com/).*
+*A version of the MFEM logo demonstrating curvilinear elements, [adaptive mesh refinement](http://mfem.github.io/doxygen/examples/README_files/index.html?amr) and (idealized) parallel partitioning. Visualization with [GLVis](http://glvis.org).*
 
 ----
 
 ![](http://mfem.github.io/images/ex1p-np100.png)
 
-*Parallel version of [Example 1](http://doxygen.mfem.googlecode.com/hg/html/ex1p_8cpp_source.html) on 100 processors with a relatively coarse version of [square-disc.mesh](https://code.google.com/p/mfem/source/browse/data/square-disc.mesh). Visualization with [GLVis](http://glvis.googlecode.com/).*
+*Parallel version of [Example 1](http://mfem.github.io/doxygen/html/ex1p_8cpp_source.html) on 100 processors with a relatively coarse version of [square-disc.mesh](https://code.google.com/p/mfem/source/browse/data/square-disc.mesh). Visualization with [GLVis](http://glvis.org).*
 
 ----
 
 ![](http://mfem.github.io/images/ex1p-np64.png)
 
-*Level lines in a cutting plane of the solution from the parallel version of [Example 1](http://doxygen.mfem.googlecode.com/hg/html/ex1p_8cpp_source.html) on 64 processors with [fichera.mesh](https://code.google.com/p/mfem/source/browse/data/fichera.mesh). Visualization with [GLVis](http://glvis.googlecode.com/).*
+*Level lines in a cutting plane of the solution from the parallel version of [Example 1](http://mfem.github.io/doxygen/html/ex1p_8cpp_source.html) on 64 processors with [fichera.mesh](https://code.google.com/p/mfem/source/browse/data/fichera.mesh). Visualization with [GLVis](http://glvis.org).*
 
 ----
 
 ![](http://mfem.github.io/images/ex1-escher.png)
 
-*Level surfaces in the interior of the solution from [Example 1](http://doxygen.mfem.googlecode.com/hg/html/ex1_8cpp_source.html) on [escher.mesh](https://code.google.com/p/mfem/source/browse/data/escher.mesh). Visualization with [GLVis](http://glvis.googlecode.com/).*
+*Level surfaces in the interior of the solution from [Example 1](http://mfem.github.io/doxygen/html/ex1_8cpp_source.html) on [escher.mesh](https://code.google.com/p/mfem/source/browse/data/escher.mesh). Visualization with [GLVis](http://glvis.org).*
 
 ----
 
@@ -66,16 +66,16 @@ This page collects screenshots from various simulations based on MFEM. Additiona
 
 ![http://mfem.github.io/images/gallery-random-aniso-full.png](http://mfem.github.io/images/gallery-random-aniso.png)
 
-*Test of the anisotropic refinement feature on a random mesh. A slightly modified version of [Example 1](http://doxygen.mfem.googlecode.com/hg/html/ex1_8cpp_source.html). Visualization with [GLVis](http://glvis.googlecode.com/).*
+*Test of the anisotropic refinement feature on a random mesh. A slightly modified version of [Example 1](http://mfem.github.io/doxygen/html/ex1_8cpp_source.html). Visualization with [GLVis](http://glvis.org).*
 
 ----
 
 ![http://mfem.github.io/images/gallery-curved-2d-full.png](http://mfem.github.io/images/gallery-curved-2d.png)
 
-*Anisotropic refinement in a 2D shock-like AMR test problem. Visualization with [GLVis](http://glvis.googlecode.com/).*
+*Anisotropic refinement in a 2D shock-like AMR test problem. Visualization with [GLVis](http://glvis.org).*
 
 ----
 
 ![http://mfem.github.io/images/gallery-ball-aniso-full.png](http://mfem.github.io/images/gallery-ball-aniso.png)
 
-*Anisotropic refinement in a 3D version of the AMR test. Portion of the spherical domain is cut away in [GLVis](http://glvis.googlecode.com/).*
+*Anisotropic refinement in a 3D version of the AMR test. Portion of the spherical domain is cut away in [GLVis](http://glvis.org).*
