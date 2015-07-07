@@ -12,19 +12,19 @@ This page collects screenshots from various simulations based on MFEM. Additiona
 
 ![](http://mfem.github.io/images/ex1p-np100.png)
 
-*Parallel version of [Example 1](http://mfem.github.io/doxygen/html/ex1p_8cpp_source.html) on 100 processors with a relatively coarse version of [square-disc.mesh](https://code.google.com/p/mfem/source/browse/data/square-disc.mesh). Visualization with [GLVis](http://glvis.org).*
+*Parallel version of [Example 1](http://mfem.github.io/doxygen/html/ex1p_8cpp_source.html) on 100 processors with a relatively coarse version of [square-disc.mesh](https://github.com/mfem/mfem/blob/master/data/square-disc.mesh). Visualization with [GLVis](http://glvis.org).*
 
 ----
 
 ![](http://mfem.github.io/images/ex1p-np64.png)
 
-*Level lines in a cutting plane of the solution from the parallel version of [Example 1](http://mfem.github.io/doxygen/html/ex1p_8cpp_source.html) on 64 processors with [fichera.mesh](https://code.google.com/p/mfem/source/browse/data/fichera.mesh). Visualization with [GLVis](http://glvis.org).*
+*Level lines in a cutting plane of the solution from the parallel version of [Example 1](http://mfem.github.io/doxygen/html/ex1p_8cpp_source.html) on 64 processors with [fichera.mesh](https://github.com/mfem/mfem/blob/master/data/fichera.mesh). Visualization with [GLVis](http://glvis.org).*
 
 ----
 
 ![](http://mfem.github.io/images/ex1-escher.png)
 
-*Level surfaces in the interior of the solution from [Example 1](http://mfem.github.io/doxygen/html/ex1_8cpp_source.html) on [escher.mesh](https://code.google.com/p/mfem/source/browse/data/escher.mesh). Visualization with [GLVis](http://glvis.org).*
+*Level surfaces in the interior of the solution from [Example 1](http://mfem.github.io/doxygen/html/ex1_8cpp_source.html) on [escher.mesh](https://github.com/mfem/mfem/blob/master/data/escher.mesh). Visualization with [GLVis](http://glvis.org).*
 
 ----
 
