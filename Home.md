@@ -12,7 +12,7 @@ MFEM is currently used in the [BLAST](http://www.llnl.gov/casc/blast), [GLVis](h
 
 ## Latest Release
 
-### [mfem-3.0.1.tgz](http://goo.gl/Is2XJq) | [Example codes](http://mfem.github.io/doxygen/examples/README_files/index.html) | [Code documentation](http://mfem.github.io/doxygen/html/index.html) | [New features](https://raw.githubusercontent.com/mfem/mfem/master/CHANGELOG)
+#### [mfem-3.0.1.tgz](http://goo.gl/Is2XJq) | [Example codes](http://mfem.github.io/doxygen/examples/README_files/index.html) | [Code documentation](http://mfem.github.io/doxygen/html/index.html) | [New features](https://raw.githubusercontent.com/mfem/mfem/master/CHANGELOG)
 
 _Please use the GitHub [issue tracker](https://github.com/mfem/mfem/issues) to report [bugs](https://github.com/mfem/mfem/issues/new) or post [questions or comments](https://github.com/mfem/mfem/issues/new)_. For older releases see [all releases](https://github.com/mfem/mfem/wiki/Releases).
 
