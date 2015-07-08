@@ -1,6 +1,22 @@
 ## Code license
 * [GNU Lesser GPL](http://www.gnu.org/licenses/lgpl.html)
 
+## Project members
+* Tzanio Kolev     
+* Veselin Dobrev   
+* Jakub Červený    
+* Stanimire Tomov  
+* Robert Rieben    
+* Umberto Villa    
+* Truman Ellis     
+* Ilya Lashuk      
+* Ido Akkerman     
+* Vladimir Tomov   
+* Thomas Brunner   
+* Aaron Fisher     
+* Robert Anderson  
+* Mark Stowell     
+
 ## Labels
 * FEM
 * FiniteElements
