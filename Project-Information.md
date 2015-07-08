@@ -1,0 +1,28 @@
+## Code license
+* [GNU Lesser GPL](http://www.gnu.org/licenses/lgpl.html)
+
+## Labels
+* FEM
+* FiniteElements
+* MFEM
+* GLVis
+* PDE
+* numerical
+* hypre
+* parallel
+* NURBS
+* MPI
+* OpenMP
+* high-order
+* AMR
+* CPlusPlus
+
+## External links
+* [GLVis](http://glvis.org)
+* [CASC](https://computation.llnl.gov/casc/)
+* [hypre](http://www.llnl.gov/CASC/hypre)
+* [metis](http://glaros.dtc.umn.edu/gkhome/metis/metis/overview)
+* [BLAST](http://www.llnl.gov/casc/blast)
+* [XBraid](http://www.llnl.gov/casc/xbraid)
+* [LAPACK](http://www.netlib.org/lapack)
+* [SuiteSparse](http://www.cise.ufl.edu/research/sparse/SuiteSparse)
