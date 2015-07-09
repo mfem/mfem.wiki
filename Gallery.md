@@ -3,7 +3,7 @@ This page collects screenshots from various simulations based on MFEM. Additiona
 
 ----
 
-![http://mfem.github.io/images/logo2-full.png](http://mfem.github.io/images/logo2-small.png)
+[![](http://mfem.github.io/images/logo2-small.png)](http://mfem.github.io/images/logo2-full.png)
 
 *A version of the MFEM logo demonstrating curvilinear elements, [adaptive mesh refinement](http://mfem.github.io/doxygen/examples/README_files/index.html?amr) and (idealized) parallel partitioning. Visualization with [GLVis](http://glvis.org).*
 
@@ -63,18 +63,18 @@ This page collects screenshots from various simulations based on MFEM. Additiona
 
 ----
 
-![http://mfem.github.io/images/gallery-random-aniso-full.png](http://mfem.github.io/images/gallery-random-aniso.png)
+[![](http://mfem.github.io/images/gallery-random-aniso.png)](http://mfem.github.io/images/gallery-random-aniso-full.png)
 
 *Test of the anisotropic refinement feature on a random mesh. A slightly modified version of [Example 1](http://mfem.github.io/doxygen/html/ex1_8cpp_source.html). Visualization with [GLVis](http://glvis.org).*
 
 ----
 
-![http://mfem.github.io/images/gallery-curved-2d-full.png](http://mfem.github.io/images/gallery-curved-2d.png)
+[![](http://mfem.github.io/images/gallery-curved-2d.png)](http://mfem.github.io/images/gallery-curved-2d-full.png)
 
 *Anisotropic refinement in a 2D shock-like AMR test problem. Visualization with [GLVis](http://glvis.org).*
 
 ----
 
-![http://mfem.github.io/images/gallery-ball-aniso-full.png](http://mfem.github.io/images/gallery-ball-aniso.png)
+[![](http://mfem.github.io/images/gallery-ball-aniso.png)](http://mfem.github.io/images/gallery-ball-aniso-full.png)
 
 *Anisotropic refinement in a 3D version of the AMR test. Portion of the spherical domain is cut away in [GLVis](http://glvis.org).*
