@@ -1,9 +1,9 @@
 ## Summary
 
 This tutorial illustrates the building and sample use of the following MFEM parallel example codes:
-  - [Example 1p](#Example_1p)
-  - [Example 2p](#Example_2p)
-  - [Example 3p](#Example_3p)
+  - [Example 1p](#example-1p)
+  - [Example 2p](#example-2p)
+  - [Example 3p](#example-3p)
 
 An interactive documentation of all example codes is available [here](http://mfem.github.io/doxygen/examples/README_files/index.html).
 
