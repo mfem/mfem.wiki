@@ -1,4 +1,4 @@
-![](http://mfem.github.io/images/logo-300.png)
+[![](http://mfem.github.io/images/logo-300.png)](https://github.com/mfem/mfem/Gallery)
 
 MFEM is a _lightweight_, _general_, _scalable_ C++ library for finite element methods. Its features include:
  * 2D and 3D, arbitrary high-order H1, [H(curl)](http://mfem.github.io/doxygen/examples/README_files/index.html?hcurl), [H(div)](http://mfem.github.io/doxygen/examples/README_files/index.html?hdiv), L2 and NURBS elements.
