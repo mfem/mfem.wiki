@@ -5,7 +5,7 @@ MFEM is a _lightweight_, _general_, _scalable_ C++ library for finite element me
  * Parallel version scalable to [hundreds of thousands](http://www.llnl.gov/casc/blast/parallel.php) of MPI cores, tightly integrated with the _[hypre](http://www.llnl.gov/CASC/hypre)_ linear solvers library.
  * Conforming or nonconforming adaptive mesh refinement ([AMR](http://mfem.github.io/doxygen/examples/README_files/index.html?amr)), including anisotropic refinement.
  * Galerkin, [mixed](http://mfem.github.io/doxygen/examples/README_files/index.html?mixed), isogeometric, [DG](http://mfem.github.io/doxygen/examples/README_files/index.html?dg) and [DPG](http://mfem.github.io/doxygen/examples/README_files/index.html?dpg) discretizations.
- * Support for triangular, quadrilateral, tetrahedral and hexahedral elements with [curved](https://github.com/glvis/glvis/wiki/MeshFormats-Curvilinear-and-more-general-meshes) boundaries.
+ * Support for triangular, quadrilateral, tetrahedral and hexahedral elements with [curved](https://github.com/glvis/glvis/wiki/Mesh-Formats-curvilinear-and-more-general-meshes) boundaries.
  * ... and [many more](https://github.com/mfem/mfem/wiki/Features).
 
 MFEM is currently used in the [BLAST](http://www.llnl.gov/casc/blast), [GLVis](http://glvis.org) and [XBraid](http://www.llnl.gov/casc/xbraid) projects. See also our [Gallery](https://github.com/mfem/mfem/wiki/Gallery).
